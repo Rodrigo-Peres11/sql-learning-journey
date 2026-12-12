@@ -28,10 +28,10 @@ aplicando conceitos a problemas de negócio.
 
 ## Ferramentas
 
-- SQL
-- SQLite
-- DB Browser for SQLite
+- MySQL
+- MySQL Workbench
 - GitHub
+- Chinook Database (versão MySQL)
 
 ## Evolução dos estudos
 
