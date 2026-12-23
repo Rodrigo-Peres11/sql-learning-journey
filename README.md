@@ -1,3 +1,8 @@
+Importante: essa renumeração é recomendada para o README. Se os arquivos SQL já estiverem publicados no GitHub com os números antigos, será necessário renomeá-los também para manter a correspondência entre a documentação e os arquivos das aulas.
+
+gerar a escrita no padrão que irá ser colocado no git hub
+Segue o texto em Markdown, pronto para copiar e colar no arquivo README.md do GitHub, mantendo a formatação original e a numeração contínua das aulas.
+
 # SQL Learning Journey
 
 ## Sobre o projeto
@@ -36,7 +41,10 @@ aplicando conceitos a problemas de negócio.
 ## Evolução dos estudos
 
 - [x] Estrutura inicial do repositório
-- [ ] Aula 01 - Fundamentos SQL
-- [ ] Aula 02 - Filtros e ordenação
-- [ ] Aula 03 - Agregações
-- [ ] Aula 04 - JOINs
+- [x] Aula 01 - Fundamentos de SQL
+- [x] Aula 02 - Filtros e Ordenação
+- [x] Aula 03 - Funções de Agregação
+- [x] Aula 04 - JOINs
+- [x] Aula 05 - Subqueries
+- [x] Aula 06 - CTEs
+- [x] Aula 07 - Window Functions
