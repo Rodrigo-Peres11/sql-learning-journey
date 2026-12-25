@@ -14,7 +14,7 @@ O projeto contempla a aplicação progressiva de consultas, filtros, funções d
 
 Chinook Database.
 
-## Conteúdos estudados
+## Conteúdos abordados
 
 - Fundamentos de SQL
 - SELECT e FROM
@@ -31,9 +31,8 @@ Chinook Database.
 - GitHub
 - Chinook Database (versão MySQL)
 
-## Evolução dos estudos
+## Evolução do projeto
 
-- [x] Estrutura inicial do repositório
 - [x] Aula 01 - Fundamentos de SQL
 - [x] Aula 02 - Filtros e Ordenação
 - [x] Aula 03 - Funções de Agregação
