@@ -1,42 +1,41 @@
-
 /*
 ===============================================================================
-SQL LEARNING JOURNEY
-AULA 03 - FUNCOES DE AGREGACAO
-PARTE 01 - COUNT(), SUM(), AVG(), MIN() E MAX()
+PROJETO: SQL LEARNING JOURNEY
+AULA 03: FUNÇÕES DE AGREGAÇÃO
+PARTE 01: COUNT(), SUM(), AVG(), MIN() E MAX()
 ===============================================================================
 
-Banco de dados: Chinook
-SGBD: MySQL
-Ferramenta: MySQL Workbench
+Banco de dados : Chinook
+SGBD           : MySQL
+Ferramenta     : MySQL Workbench
 
-OBJETIVO:
-Aprender a utilizar funcoes de agregacao para gerar indicadores
-consolidados a partir de uma base de dados.
+OBJETIVO
+Utilizar funções de agregação para consolidar informações e calcular
+indicadores a partir dos registros da tabela Invoice.
 
-CONTEUDOS ABORDADOS:
-- COUNT() : Contagem de registros.
-- SUM()   : Soma de valores.
-- AVG()   : Calculo de media.
-- MIN()   : Identificacao do menor valor.
-- MAX()   : Identificacao do maior valor.
+CONCEITOS
+- COUNT(): contabiliza registros.
+- SUM(): soma valores.
+- AVG(): calcula a média.
+- MIN(): identifica o menor valor.
+- MAX(): identifica o maior valor.
 
 ===============================================================================
 */
 
 
 /*
-===============================================================================
-EXERCICIO 01 - CONTAGEM DE FATURAS
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 01 — QUANTIDADE DE FATURAS
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Na tabela Invoice, conte quantas faturas estao registradas.
+ENUNCIADO
+Contar a quantidade de faturas registradas na tabela Invoice.
 
-CONCEITO:
-COUNT(*) contabiliza todos os registros da tabela.
+APLICAÇÃO
+Mensurar o volume de transações registradas.
 
-RESOLUCAO:
+RESOLUÇÃO
 */
 
 SELECT
@@ -45,18 +44,18 @@ FROM Invoice;
 
 
 /*
-===============================================================================
-EXERCICIO 02 - FATURAMENTO TOTAL
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 02 — FATURAMENTO TOTAL
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Calcule o faturamento total de todas as faturas registradas
-na tabela Invoice.
+ENUNCIADO
+Calcular o faturamento total considerando os valores registrados na coluna
+Total da tabela Invoice.
 
-CONCEITO:
-SUM() realiza a soma dos valores de uma coluna numerica.
+APLICAÇÃO
+Consolidar o valor financeiro das faturas.
 
-RESOLUCAO:
+RESOLUÇÃO
 */
 
 SELECT
@@ -65,18 +64,17 @@ FROM Invoice;
 
 
 /*
-===============================================================================
-EXERCICIO 03 - VALOR MEDIO DAS FATURAS
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 03 — VALOR MÉDIO DAS FATURAS
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Calcule o valor medio das faturas registradas na tabela Invoice.
+ENUNCIADO
+Calcular o valor médio das faturas registradas na tabela Invoice.
 
-CONCEITO:
-AVG() calcula a media aritmetica dos valores de uma coluna.
-Valores NULL sao desconsiderados no calculo.
+APLICAÇÃO
+Obter o valor médio por transação, utilizado como indicador de ticket médio.
 
-RESOLUCAO:
+RESOLUÇÃO
 */
 
 SELECT
@@ -85,19 +83,17 @@ FROM Invoice;
 
 
 /*
-===============================================================================
-EXERCICIO 04 - MENOR E MAIOR FATURA
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 04 — MENOR E MAIOR FATURA
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Identifique o menor e o maior valor de fatura registrado
-na tabela Invoice.
+ENUNCIADO
+Identificar o menor e o maior valor de fatura registrado na tabela Invoice.
 
-CONCEITOS:
-MIN() identifica o menor valor de uma coluna.
-MAX() identifica o maior valor de uma coluna.
+APLICAÇÃO
+Conhecer os limites de valor das transações registradas.
 
-RESOLUCAO:
+RESOLUÇÃO
 */
 
 SELECT
@@ -107,24 +103,23 @@ FROM Invoice;
 
 
 /*
-===============================================================================
-EXERCICIO 05 - CONSOLIDACAO DE INDICADORES
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 05 — CONSOLIDAÇÃO DE INDICADORES
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Crie uma unica consulta que apresente:
-
+ENUNCIADO
+Criar uma única consulta que apresente:
 1. Quantidade de faturas.
 2. Faturamento total.
-3. Ticket medio.
+3. Ticket médio.
 4. Menor valor de fatura.
 5. Maior valor de fatura.
 
-CONCEITO:
-E possivel utilizar diferentes funcoes de agregacao
-em uma mesma consulta SQL.
+APLICAÇÃO
+Consolidar diferentes métricas em uma única consulta, como em uma visão
+resumida de indicadores.
 
-RESOLUCAO:
+RESOLUÇÃO
 */
 
 SELECT
@@ -138,54 +133,24 @@ FROM Invoice;
 
 /*
 ===============================================================================
-RESUMO DA AULA 03 - PARTE 01
+RESUMO DA AULA
 ===============================================================================
 
-FUNCOES ESTUDADAS:
+Nesta etapa foram praticadas as funções:
+- COUNT(): contagem de registros.
+- SUM(): soma de valores.
+- AVG(): cálculo de média.
+- MIN(): menor valor.
+- MAX(): maior valor.
 
-1. COUNT()
-   Utilizada para contabilizar registros.
+APLICAÇÕES ANALÍTICAS
+As funções de agregação permitem consolidar volumes e valores financeiros,
+calcular médias e construir indicadores que podem ser utilizados em análises
+e relatórios gerenciais.
 
-2. SUM()
-   Utilizada para somar valores numericos.
-
-3. AVG()
-   Utilizada para calcular medias.
-
-4. MIN()
-   Utilizada para identificar o menor valor.
-
-5. MAX()
-   Utilizada para identificar o maior valor.
-
-RESULTADO DOS EXERCICIOS:
-
-Total de exercicios: 5
-Exercicios corretos: 5
-Exercicios incorretos: 0
-Aproveitamento: 100%
-
-APLICACOES NO CONTEXTO PROFISSIONAL:
-
-- Calculo de faturamento e volume financeiro.
-- Contagem de pedidos, compras e vendas.
-- Calculo de ticket medio.
-- Identificacao de maiores e menores operacoes.
-- Construcao de indicadores para dashboards e relatorios gerenciais.
-
-PROXIMA ETAPA:
-
-AULA 03 - PARTE 02
-
-Conteudos:
-- GROUP BY: agrupamento de registros.
-- HAVING: filtragem de resultados agrupados.
-
-Objetivo:
-Desenvolver analises segmentadas por cliente, pais e outras
-categorias, ampliando a capacidade de extrair informacoes
-estrategicas de uma base de dados.
+PRÓXIMA ETAPA
+Aula 03 — Parte 02: GROUP BY e HAVING.
 
 ===============================================================================
-FIM DO ARQUIVO - AULA 03 / PARTE 01
+FIM DA AULA 03 — PARTE 01
 ===============================================================================
