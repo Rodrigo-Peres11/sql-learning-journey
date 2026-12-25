@@ -1,4 +1,5 @@
-# SQL Learning Journey
+
+# SQL Learning Journey | MySQL
 
 ## Sobre o projeto
 
@@ -12,24 +13,30 @@ O projeto contempla a aplicação progressiva de consultas, filtros, funções d
 
 ## Banco de dados utilizado
 
-Chinook Database.
+**Chinook Database**
+
+Base de dados relacional que simula uma loja de mídia digital, contendo informações sobre clientes, faturas, produtos, artistas e vendas.
 
 ## Conteúdos abordados
 
-- Fundamentos de SQL
-- SELECT e FROM
-- Filtros e ordenação
-- Funções de agregação
-- JOINs
-- Subqueries e CTEs
-- Window Functions
+- **Fundamentos de SQL:** SELECT, FROM e estrutura de consultas.
+- **Filtros e ordenação:** WHERE, IN, BETWEEN, ORDER BY e operadores lógicos.
+- **Funções de agregação:** COUNT, SUM, AVG, MIN e MAX.
+- **Agrupamento de dados:** GROUP BY e HAVING.
+- **Relacionamento entre tabelas:** INNER JOIN e LEFT JOIN.
+- **Consultas aninhadas:** Subqueries.
+- **Expressões de tabela comuns:** CTEs (Common Table Expressions).
+- **Funções analíticas:** Window Functions.
 
-## Ferramentas
+## Tecnologias e ferramentas
 
-- MySQL
-- MySQL Workbench
-- GitHub
-- Chinook Database (versão MySQL)
+- **MySQL:** sistema de gerenciamento de banco de dados.
+- **MySQL Workbench:** ambiente de desenvolvimento e execução das consultas.
+- **GitHub:** versionamento e documentação do projeto.
+
+## Base de dados
+
+- Chinook Database — versão compatível com MySQL.
 
 ## Evolução do projeto
 
@@ -40,3 +47,7 @@ Chinook Database.
 - [x] Aula 05 - Subqueries
 - [x] Aula 06 - CTEs
 - [x] Aula 07 - Window Functions
+
+## Objetivo profissional
+
+Aplicar conhecimentos em SQL no desenvolvimento de análises de dados, construção de indicadores e extração de informações para apoiar processos de tomada de decisão nas áreas de negócio.
