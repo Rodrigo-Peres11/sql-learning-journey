@@ -1,40 +1,42 @@
-
 /*
 ===============================================================================
-SQL LEARNING JOURNEY
-AULA 02 - FILTROS E ORDENACAO DE DADOS
+PROJETO: SQL LEARNING JOURNEY
+AULA 02: FILTROS E ORDENAÇÃO DE DADOS
 ===============================================================================
 
-Banco de dados: Chinook
-SGBD: MySQL
-Ferramenta: MySQL Workbench
+Banco de dados : Chinook
+SGBD           : MySQL
+Ferramenta     : MySQL Workbench
 
-OBJETIVO:
-Praticar comandos de filtragem e ordenacao de dados utilizando:
-- WHERE
-- AND
-- IN
-- BETWEEN
-- LIKE
-- ORDER BY
-- ASC
-- DESC
+OBJETIVO
+Aplicar condições para selecionar registros específicos e ordenar os
+resultados de acordo com critérios definidos.
 
-Autor: Rodrigo
+CONCEITOS
+- WHERE: filtra registros.
+- AND: combina condições que devem ser verdadeiras.
+- IN: verifica se um valor pertence a uma lista.
+- BETWEEN: filtra valores dentro de um intervalo.
+- LIKE: pesquisa padrões em textos.
+- ORDER BY: ordena os resultados.
+- ASC / DESC: define a ordenação crescente ou decrescente.
+
 ===============================================================================
 */
 
 
 /*
-===============================================================================
-EXERCICIO 01 - CLIENTES CADASTRADOS NO BRASIL
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 01 — CLIENTES CADASTRADOS NO BRASIL
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Na tabela Customer, exiba todos os clientes que estao cadastrados
-no pais Brazil.
+ENUNCIADO
+Na tabela Customer, exibir todos os clientes cadastrados no Brasil.
 
-RESOLUCAO:
+APLICAÇÃO
+Filtrar uma base de clientes por país.
+
+RESOLUÇÃO
 */
 
 SELECT *
@@ -43,15 +45,18 @@ WHERE Country = 'Brazil';
 
 
 /*
-===============================================================================
-EXERCICIO 02 - CLIENTES DE SAO PAULO
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 02 — CLIENTES DE SÃO PAULO
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Na tabela Customer, exiba FirstName, LastName e Country dos clientes
-que moram no Brasil, especificamente na cidade de Sao Paulo.
+ENUNCIADO
+Na tabela Customer, exibir nome, sobrenome e país dos clientes que moram
+no Brasil, especificamente na cidade de São Paulo.
 
-RESOLUCAO:
+APLICAÇÃO
+Combinar condições para segmentar registros por país e cidade.
+
+RESOLUÇÃO
 */
 
 SELECT
@@ -64,15 +69,17 @@ WHERE Country = 'Brazil'
 
 
 /*
-===============================================================================
-EXERCICIO 03 - CLIENTES DE PAISES ESPECIFICOS
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 03 — CLIENTES DE PAÍSES ESPECÍFICOS
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Na tabela Customer, exiba todos os clientes que moram no Brasil,
-Canada ou Alemanha.
+ENUNCIADO
+Exibir todos os clientes que moram no Brasil, Canadá ou Alemanha.
 
-RESOLUCAO:
+APLICAÇÃO
+Selecionar registros que correspondam a um conjunto de valores.
+
+RESOLUÇÃO
 */
 
 SELECT *
@@ -81,15 +88,17 @@ WHERE Country IN ('Brazil', 'Canada', 'Germany');
 
 
 /*
-===============================================================================
-EXERCICIO 04 - FATURAS DENTRO DE UM INTERVALO DE VALORES
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 04 — FATURAS EM UM INTERVALO DE VALORES
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Na tabela Invoice, exiba todas as faturas cujo valor total esteja
-entre 10 e 20.
+ENUNCIADO
+Na tabela Invoice, exibir as faturas cujo valor total esteja entre 10 e 20.
 
-RESOLUCAO:
+APLICAÇÃO
+Filtrar transações por faixa de valor.
+
+RESOLUÇÃO
 */
 
 SELECT *
@@ -98,15 +107,17 @@ WHERE Total BETWEEN 10 AND 20;
 
 
 /*
-===============================================================================
-EXERCICIO 05 - CLIENTES COM NOMES INICIADOS PELA LETRA M
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 05 — CLIENTES CUJO NOME COMEÇA COM A LETRA M
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Na tabela Customer, exiba o primeiro nome dos clientes cujo nome
-comeca com a letra M.
+ENUNCIADO
+Exibir o primeiro nome dos clientes cujo nome começa com a letra M.
 
-RESOLUCAO:
+APLICAÇÃO
+Pesquisar registros textuais por meio de um padrão.
+
+RESOLUÇÃO
 */
 
 SELECT
@@ -116,15 +127,17 @@ WHERE FirstName LIKE 'M%';
 
 
 /*
-===============================================================================
-EXERCICIO 06 - CLIENTES DO BRASIL OU ARGENTINA
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 06 — CLIENTES DO BRASIL OU DA ARGENTINA
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Na tabela Customer, exiba todos os clientes que moram no Brasil
-ou na Argentina.
+ENUNCIADO
+Exibir todos os clientes que moram no Brasil ou na Argentina.
 
-RESOLUCAO:
+APLICAÇÃO
+Utilizar IN para simplificar a seleção de múltiplos valores de uma coluna.
+
+RESOLUÇÃO
 */
 
 SELECT *
@@ -133,15 +146,18 @@ WHERE Country IN ('Brazil', 'Argentina');
 
 
 /*
-===============================================================================
-EXERCICIO 07 - MAIORES FATURAS
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 07 — MAIORES FATURAS
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Na tabela Invoice, exiba InvoiceId, CustomerId e Total,
-ordenando os resultados do maior para o menor valor de fatura.
+ENUNCIADO
+Exibir InvoiceId, CustomerId e Total, ordenando as faturas do maior para
+o menor valor.
 
-RESOLUCAO:
+APLICAÇÃO
+Identificar as transações de maior valor.
+
+RESOLUÇÃO
 */
 
 SELECT
@@ -153,16 +169,18 @@ ORDER BY Total DESC;
 
 
 /*
-===============================================================================
-EXERCICIO 08 - FATURAS SUPERIORES A 10, ORDENADAS POR DATA
-===============================================================================
+-------------------------------------------------------------------------------
+EXERCÍCIO 08 — FATURAS SUPERIORES A 10 ORDENADAS POR DATA
+-------------------------------------------------------------------------------
 
-ENUNCIADO:
-Na tabela Invoice, exiba InvoiceId, CustomerId, InvoiceDate e Total
-das faturas com valor superior a 10, ordenando os resultados pela
-data da fatura em ordem decrescente.
+ENUNCIADO
+Exibir InvoiceId, CustomerId, InvoiceDate e Total das faturas com valor
+superior a 10, ordenando os resultados pela data em ordem decrescente.
 
-RESOLUCAO:
+APLICAÇÃO
+Combinar filtragem por valor e ordenação cronológica.
+
+RESOLUÇÃO
 */
 
 SELECT
@@ -177,28 +195,20 @@ ORDER BY InvoiceDate DESC;
 
 /*
 ===============================================================================
-RESUMO DA AULA 02
+RESUMO DA AULA
 ===============================================================================
 
-EXERCICIOS REALIZADOS: 8
-EXERCICIOS CORRETOS: 8
-APROVEITAMENTO: 100%
+Nesta aula foram praticados:
+- Filtragem de registros com WHERE.
+- Combinação de condições com AND.
+- Seleção de múltiplos valores com IN.
+- Filtragem por intervalo com BETWEEN.
+- Pesquisa por padrões com LIKE.
+- Ordenação com ORDER BY, ASC e DESC.
 
-CONCEITOS PRATICADOS:
-
-1. WHERE    - Filtragem de registros.
-2. AND      - Combinacao de condicoes.
-3. IN       - Selecao de multiplos valores.
-4. BETWEEN  - Filtragem por intervalo.
-5. LIKE     - Pesquisa por padroes de texto.
-6. ORDER BY - Ordenacao dos resultados.
-7. DESC     - Ordenacao decrescente.
-
-PROXIMA AULA:
-Funcoes de agregacao e agrupamento de dados:
-COUNT(), SUM(), AVG(), MIN(), MAX(), GROUP BY e HAVING.
+PRÓXIMA AULA
+Funções de agregação e consolidação de indicadores.
 
 ===============================================================================
 FIM DA AULA 02
 ===============================================================================
-*/
